@@ -2,4 +2,3 @@
 *.py[cod]
 .venv/
 venv/
-findings.json
